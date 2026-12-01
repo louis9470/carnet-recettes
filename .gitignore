@@ -1,0 +1,6 @@
+# secrets (une fois commites, ils seraient une vulnerabilite)
+.env
+# dossier ignore
+brouillons/
+# famille de fichiers
+*.log
